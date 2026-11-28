@@ -308,7 +308,7 @@
     nav: [['experience', 'Experience'], ['work', 'Work'], ['oss', 'Open source'], ['stack', 'Skills'], ['about', 'About'], ['contact', 'Contact']],
     letsTalk: 'Let’s talk', email: 'Email', copyEmail: 'Copy email', copied: 'Copied',
     openMenu: 'Open menu', closeMenu: 'Close menu', toDark: 'Switch to dark theme', toLight: 'Switch to light theme',
-    badge: 'Open to new roles · relocation-ready',
+    badge: 'Open to new roles · Riyadh, Saudi Arabia',
     roles: ['Full stack', 'Backend', 'Applied AI'],
     headline: 'I build software that stays correct under',
     rot: ['concurrency.', 'retries.', 'peak traffic.', 'partial failure.'],
@@ -366,12 +366,12 @@
     aboutKicker: '05 — GET /about', aboutTitle: 'A software engineer who’s comfortable anywhere in the stack.',
     about1: 'I build complete features: the React screen, the API behind it, the data model, the background jobs and events, and the monitoring once it’s live. Most of my depth is on the backend, and I’m just as happy shipping the UI.',
     about2: 'A big part of my recent work is applied AI: multi-agent support bots, retrieval over company data, and vision pipelines that read documents from photos. I treat them like any other service: traced, tested, and with a safe handover to a human.',
-    facts: [['experience', 'Nearly 3 years in production'], ['based in', 'Cairo · open to relocation'], ['languages', 'Arabic native · English fluent'], ['education', 'B.Sc. CS & IT · 2024']],
+    facts: [['experience', 'Nearly 3 years in production'], ['based in', 'Riyadh, Saudi Arabia'], ['languages', 'Arabic native · English fluent'], ['education', 'B.Sc. CS & IT · 2024']],
     contactKicker: '06 — POST /contact', contactTitle: 'Let’s build something that ', contactAccent: 'stays up.',
-    contactText: 'Hiring a software engineer for backend, full-stack or AI work? Send me a message. I’m open to relocation.',
+    contactText: 'Hiring a software engineer for backend, full-stack or AI work? I’m based in Riyadh and happy to hear from you.',
     liSub: 'Software Engineer · Backend, Full stack & AI', connect: 'Connect',
     phone: 'Phone', alsoWa: 'also on WhatsApp', call: 'Call',
-    footLeft: '© 2026 Ibrahim Ahmed', footRight: '200 OK · built in Cairo'
+    footLeft: '© 2026 Ibrahim Ahmed', footRight: '200 OK · Riyadh, Saudi Arabia'
   };
 
   const ar = {
@@ -383,7 +383,7 @@
     nav: [['experience', 'الخبرة'], ['work', 'العمل'], ['oss', 'مفتوح المصدر'], ['stack', 'المهارات'], ['about', 'نبذة'], ['contact', 'تواصل']],
     letsTalk: 'تواصل معي', email: 'البريد الإلكتروني', copyEmail: 'نسخ البريد', copied: 'تم النسخ',
     openMenu: 'فتح القائمة', closeMenu: 'إغلاق القائمة', toDark: 'الوضع الداكن', toLight: 'الوضع الفاتح',
-    badge: 'متاح لفرص عمل جديدة · مستعد للانتقال',
+    badge: 'متاح لفرص عمل جديدة · الرياض، السعودية',
     roles: ['Full stack', 'Backend', 'Applied AI'],
     headline: 'أبني أنظمة تظل دقيقة رغم',
     rot: ['الطلبات المتزامنة.', 'إعادة المحاولات.', 'ذروة الضغط.', 'الأعطال الجزئية.'],
@@ -441,12 +441,12 @@
     aboutKicker: '05 — GET /about', aboutTitle: 'مهندس برمجيات يعمل بارتياح في كل طبقات النظام.',
     about1: 'أبني ميزات كاملة: شاشة React، والـ API خلفها، ونموذج البيانات، والمهام الخلفية والأحداث، والمراقبة بعد الإطلاق. معظم عمقي في الـ backend، وأستمتع بإطلاق الواجهة بالقدر نفسه.',
     about2: 'جزء كبير من عملي الأخير ذكاء اصطناعي تطبيقي: بوتات دعم متعددة الوكلاء، واسترجاع من بيانات الشركة، وأنظمة vision تقرأ المستندات من الصور. أعاملها مثل أي خدمة أخرى: متتبَّعة ومختبرة، ومع تحويل آمن إلى موظف بشري.',
-    facts: [['الخبرة', 'قرابة 3 سنوات في بيئة الإنتاج'], ['المقر', 'القاهرة · مستعد للانتقال'], ['اللغات', 'العربية لغة أم · الإنجليزية بطلاقة'], ['التعليم', 'بكالوريوس علوم الحاسب · 2024']],
+    facts: [['الخبرة', 'قرابة 3 سنوات في بيئة الإنتاج'], ['المقر', 'الرياض، السعودية'], ['اللغات', 'العربية لغة أم · الإنجليزية بطلاقة'], ['التعليم', 'بكالوريوس علوم الحاسب · 2024']],
     contactKicker: '06 — POST /contact', contactTitle: 'لنبنِ معًا شيئًا ', contactAccent: 'يبقى يعمل.',
-    contactText: 'تبحث عن مهندس برمجيات لعمل backend أو full stack أو ذكاء اصطناعي؟ راسلني. أنا مستعد للانتقال.',
+    contactText: 'تبحث عن مهندس برمجيات لعمل backend أو full stack أو ذكاء اصطناعي؟ أنا مقيم في الرياض ويسعدني تواصلك.',
     liSub: 'مهندس برمجيات · Backend وFull stack وAI', connect: 'تواصل',
     phone: 'الهاتف', alsoWa: 'متاح على WhatsApp', call: 'اتصال',
-    footLeft: '© 2026 إبراهيم أحمد', footRight: '200 OK · صُنع في القاهرة'
+    footLeft: '© 2026 إبراهيم أحمد', footRight: '200 OK · الرياض، السعودية'
   };
 
   window.CONTENT = { demo, oss, baton, work, skills, en, ar, GH, code };
